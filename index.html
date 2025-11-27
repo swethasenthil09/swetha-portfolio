@@ -1,0 +1,207 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Swetha | Developer & Designer</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    <style>
+           /* Navigation Bar */
+    #navbar {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.15); /* semi-transparent */
+        backdrop-filter: blur(10px); /* blur effect for a modern look */
+        border-bottom: 2px solid #ffcc00; /* subtle accent */
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        padding: 10px 0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        border-radius: 0 0 15px 15px;
+        transition: background 0.3s, border 0.3s;
+    }
+
+    #navbar ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+    }
+
+    #navbar ul li a {
+        color: #fff; /* white text */
+        text-decoration: none;
+        font-weight: bold;
+        padding: 6px 12px;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+    }
+
+    #navbar ul li a:hover {
+        color: #ffcc00; /* accent color on hover */
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+        /* Section Backgrounds */
+        body { padding-top: 60px; } /* space for fixed navbar */
+        #header { background: linear-gradient(135deg, #6a11cb, #2575fc); color: white; }
+        #one { background-color: #f5f5f5; color: #333; }
+        #two { background: linear-gradient(135deg, #ff7e5f, #feb47b); color: white; }
+        #three { background-color: #ffffff; color: #333; }
+        #four { background: linear-gradient(135deg, #43cea2, #185a9d); color: white; }
+        #footer { background-color: #222; color: #aaa; }
+
+        /* Profile image */
+        #header .image.avatar img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        /* Project icons */
+        .icon-circle { font-size: 80px; text-align: center; margin-bottom: 20px; color: #2575fc; }
+    </style>
+</head>
+<body class="is-preload">
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <ul>
+            <li><a href="#header">Home</a></li>
+            <li><a href="#one">About Me</a></li>
+            <li><a href="#two">Skills</a></li>
+            <li><a href="#three">Projects</a></li>
+            <li><a href="#four">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+<section id="header" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb); color: white;">
+
+        <div class="inner">
+            <span class="image avatar"><img src="images/mypic1.jpeg" alt="Swetha" /></span>
+            <h1>Hi, I'm <strong>Swetha</strong></h1>
+            <p>Developer • Designer • Tech Student<br/>
+            Passionate about building meaningful projects, exploring STEM learning, and creating interactive experiences.</p>
+            <ul class="actions special">
+                <li><a href="#one" class="button scrolly">Explore My Work</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- About Me -->
+<section id="one" class="main style1">
+    <div class="container">
+        <div class="row gtr-150">
+            <div class="col-6 col-12-medium">
+                <header class="major"><h2>About Me</h2></header>
+                <p>
+                    I'm Swetha, a passionate tech enthusiast exploring development, design, and innovation.
+                    I enjoy building projects that blend creativity and logic, from gamified learning systems to interactive apps and music platforms.
+                </p>
+                <p>
+                    I love experimenting with code, designing intuitive interfaces, and exploring new technologies.
+                    Whether it’s coding a solution or personalizing user experiences, I aim to create meaningful projects.
+                </p>
+                <p>
+                    Beyond tech, I draw inspiration from music, art, and gamification to make my work both functional and engaging.
+                </p>
+            </div>
+            <div class="col-6 col-12-medium imp-medium">
+                <span class="image fit"><img src="images/mypic1.jpeg" alt="Swetha" /></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Skills -->
+    <section id="two" class="main style2">
+        <div class="container">
+            <div class="row gtr-150">
+                <div class="col-6 col-12-medium">
+                    <ul class="major-icons">
+                        <li><span class="icon solid style1 major fa-code"></span></li>
+                        <li><span class="icon solid style2 major fa-pencil-ruler"></span></li>
+                        <li><span class="icon solid style3 major fa-laptop-code"></span></li>
+                        <li><span class="icon solid style4 major fa-lightbulb"></span></li>
+                        <li><span class="icon solid style5 major fa-terminal"></span></li>
+                        <li><span class="icon solid style6 major fa-layer-group"></span></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-12-medium">
+                    <header class="major"><h2>Skills & Interests</h2></header>
+                    <p><strong>Programming:</strong> C, Python, HTML/CSS, JavaScript</p>
+                    <p><strong>Design:</strong> UI/UX, Layout, Gamification, App Design</p>
+                    <p><strong>Interests:</strong> STEM learning apps, interactive projects, gamified learning systems, music apps.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="three" class="main style1 special">
+        <div class="container">
+            <header class="major"><h2>My Projects</h2></header>
+            <p>A few of the things I've built so far.</p>
+            <div class="row gtr-150">
+                <!-- Project 1 -->
+                <div class="col-4 col-12-medium">
+                    <div class="icon-circle"><span class="icon solid fa-home"></span></div>
+                    <h3>Smart Gram Sewa</h3>
+                    <p>A community-focused platform connecting rural users with local service providers like plumbers, tailors, tutors, and more.</p>
+                </div>
+                <!-- Project 2 -->
+                <div class="col-4 col-12-medium">
+                    <div class="icon-circle"><span class="icon solid fa-music"></span></div>
+                    <h3>Freefy</h3>
+                    <p>A music app that personalizes playlists by singer or shuffling songs, making listening more fun and dynamic for users.</p>
+                </div>
+                <!-- Project 3 -->
+                <div class="col-4 col-12-medium">
+                    <div class="icon-circle"><span class="icon solid fa-dragon"></span></div>
+                    <h3>Demon Slayer</h3>
+                    <p>A gamified STEM learning app for students, combining anime-inspired visuals and interactive challenges to make learning fun.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="four" class="main style2 special">
+        <div class="container">
+            <header class="major"><h2>Let’s Connect</h2></header>
+            <p>Reach out to me for collaborations, projects, or just to say hi!</p>
+            <ul class="actions special">
+                <li><a href="https://www.linkedin.com/in/swetha-senthil-72210731b/" class="button wide primary">LinkedIn</a></li>
+                <li><a href="https://github.com/swethasenthil09/swetha-portfolio" class="button wide">GitHub</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="footer">
+        <ul class="icons">
+            <li><a href="https://github.com/yourusername" class="icon brands alt fa-github"></a></li>
+            <li><a href="https://www.linkedin.com/in/swetha-senthil-72210731b/" class="icon brands alt fa-linkedin"></a></li>
+            <li><a href="mailto:swetha@example.com" class="icon solid alt fa-envelope"></a></li>
+        </ul>
+        <ul class="copyright">
+            <li>&copy; 2025 Swetha</li><li>Design: HTML5 UP</li>
+        </ul>
+    </section>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
